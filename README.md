@@ -8,8 +8,8 @@ The board was designed with a focus on **compact layout, reliable power distribu
 
 The project includes the complete **schematic, PCB layout, Bill of Materials (BOM), and Gerber fabrication files**.
 
-![ESP-S3 Compact Dev Board](https://github.com/KaisBergaoui/ESP32_S3_WROOM_1_Customized_Dev_Board/blob/main/Media/ESP32_S3_Customized_Dev_Board.jpg)
-![ESP-S3 Compact Dev Board](https://github.com/KaisBergaoui/ESP32_S3_WROOM_1_Customized_Dev_Board/blob/main/Media/ESP32_S3_Customized_Dev_Board.jpg)
+![ESP-S3 IoT Board](https://github.com/KaisBergaoui/ESP32_S3_IoT_Board_v1.0/blob/main/media/05%20-%20ESP32_S3_IoT_Board%20F.png)
+![ESP-S3 IoT Board](https://github.com/KaisBergaoui/ESP32_S3_IoT_Board_v1.0/blob/main/media/06%20-%20ESP32_S3_IoT_Board%20B.png)
 
 ---
 
