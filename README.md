@@ -1,4 +1,4 @@
-# **ESP32_S3_IoT_Board_v1.0**
+# **ESP32 S3 General purpose IoT Board v1.0**
 
 ## **Project Summary**
 
@@ -15,17 +15,26 @@ The project includes the complete **schematic, PCB layout, Bill of Materials (BO
 
 ## **Key Features**
 
-* **Microcontroller:** ESP32-based IoT platform
+* **Microcontroller:** ESP32-C3-02 SoC 
 * **PCB:** Custom 4-layer PCB designed in KiCad
-* **Connectivity:** Wi-Fi and Bluetooth/BLE through the ESP32
-* **Power Management:** Dedicated power regulation and distribution
+* **Connectivity:** Wi-Fi and Bluetooth/BLE through the ESP32 SoC
+* **Power Inputs**:
+  - USB-C connector for charging and data transfer.
+  - LiPo battery connector with onboard charging circuitry.
+* **Power Management:** TP4056 IC for single-cell Li-ion battery charging with thermal regulation and battery protection
+* **Sensors and Modules:**
+  - BME280: temperature, humidity, and pressure sensing.
+  - TEMT6000: Ambient light.
+  - Microphone with amplifier circuit0.
+  - Mini SD card reader for data storage.
+  - Flash memory for additional storage.
 * **USB Interface:** USB connectivity for power and/or programming
-* **Expansion:** GPIO, communication interfaces, and peripheral connections
-* **PCB Grounding:** Dedicated internal ground plane
-* **Power Distribution:** Dedicated internal power layer
-* **Ground Pour:** Top and bottom layer ground copper with stitching vias
-* **Decoupling:** Local bypass/decoupling capacitors placed close to IC power pins
-* **Manufacturing:** Complete Gerber and drill files prepared for fabrication
+* **Expansion:**
+- GPIO: 08, 18, 19
+- I2C
+* **User Interface:**
+- Buttons: BOOT and RESET
+- LED indicators
 
 ## **PCB Layer Stackup**
 
@@ -88,21 +97,3 @@ This hardware project is released under the **MIT License**.
 Feel free to modify and use it for personal or commercial projects.
 
 ---
-
-
-## Key Features
-
-* **Microcontroller:** ESP32-based IoT platform
-* **PCB:** Custom 4-layer PCB designed in KiCad
-* **Connectivity:** Wi-Fi and Bluetooth/BLE through the ESP32
-* **Power Management:** Dedicated power regulation and distribution
-* **USB Interface:** USB connectivity for power and/or programming
-* **Expansion:** GPIO, communication interfaces, and peripheral connections
-* **PCB Grounding:** Dedicated internal ground plane
-* **Power Distribution:** Dedicated internal power layer
-* **Ground Pour:** Top and bottom layer ground copper with stitching vias
-* **Decoupling:** Local bypass/decoupling capacitors placed close to IC power pins
-* **Manufacturing:** Complete Gerber and drill files prepared for fabrication
-
----
-
