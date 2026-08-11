@@ -30,11 +30,11 @@ The project includes the complete **schematic, PCB layout, Bill of Materials (BO
   - Flash memory for additional storage.
 * **USB Interface:** USB connectivity for power and/or programming
 * **Expansion:**
- - GPIO: 08, 18, 19
- - I2C
+  - GPIO: 08, 18, 19
+  - I2C
 * **User Interface:**
- - Buttons: BOOT and RESET
- - LED indicators
+  - Buttons: BOOT and RESET
+  - LED indicators
 
 ## **Applications**
 
