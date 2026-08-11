@@ -1,4 +1,4 @@
-# **ESP32 S3 General purpose IoT Board v1.0**
+# **ESP32 S3 IoT Board v1.0**
 
 ## **Project Summary**
 
@@ -36,6 +36,18 @@ The project includes the complete **schematic, PCB layout, Bill of Materials (BO
 - Buttons: BOOT and RESET
 - LED indicators
 
+## **Applications**
+
+The PCB architecture makes the design suitable for a range of IoT, embedded, and data-logging applications, including:
+
+- IoT edge devices for environmental monitoring
+- Battery-powered data logging systems
+- Remote monitoring and sensing platforms
+- Wireless sensor nodes
+- Low-power embedded systems
+- Prototyping platforms for ESP32-based projects
+- Custom IoT product development and proof-of-concept platforms
+
 ## **PCB Layer Stackup**
 
 The board uses a **4-layer stackup** designed to provide a good balance between routing flexibility, power integrity, and signal integrity.
@@ -48,8 +60,6 @@ The board uses a **4-layer stackup** designed to provide a good balance between 
 | **L4 – Bottom**  | Signal routing                                         |
 
 The dedicated internal ground plane provides a low-impedance return path for signals routed on the outer layers.
-
-Ground stitching vias are used to connect the top and bottom copper pours to the internal ground plane.
 
 ---
 
