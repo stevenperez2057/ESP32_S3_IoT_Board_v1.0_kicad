@@ -30,23 +30,23 @@ The project includes the complete **schematic, PCB layout, Bill of Materials (BO
   - Flash memory for additional storage.
 * **USB Interface:** USB connectivity for power and/or programming
 * **Expansion:**
-- GPIO: 08, 18, 19
-- I2C
+ - GPIO: 08, 18, 19
+ - I2C
 * **User Interface:**
-- Buttons: BOOT and RESET
-- LED indicators
+ - Buttons: BOOT and RESET
+ - LED indicators
 
 ## **Applications**
 
 The PCB architecture makes the design suitable for a range of IoT, embedded, and data-logging applications, including:
 
-- IoT edge devices for environmental monitoring
-- Battery-powered data logging systems
-- Remote monitoring and sensing platforms
-- Wireless sensor nodes
-- Low-power embedded systems
-- Prototyping platforms for ESP32-based projects
-- Custom IoT product development and proof-of-concept platforms
+ - IoT edge devices for environmental monitoring
+ - Battery-powered data logging systems
+ - Remote monitoring and sensing platforms
+ - Wireless sensor nodes
+ - Low-power embedded systems
+ - Prototyping platforms for ESP32-based projects
+ - Custom IoT product development and proof-of-concept platforms
 
 ## **PCB Layer Stackup**
 
