@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.5"
     },
-    "CreationDate": "2026-08-11T17:29:17-04:00"
+    "CreationDate": "2026-08-11T21:43:58-04:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "ESP32_S3_02_IoT_Board",
       "GUID": "45535033-325f-4533-935f-30325f496f54",
-      "Revision": "0.1"
+      "Revision": "1.1"
     },
     "Size": {
       "X": 80.05,
