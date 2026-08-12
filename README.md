@@ -1,4 +1,4 @@
-# **ESP32 S3 IoT Board v1.1**
+# **ESP32 S3 IoT Board v1.x**
 
 ## **Project Summary**
 
